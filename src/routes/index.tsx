@@ -47,7 +47,7 @@ export const Route = createFileRoute("/")({
   loader: async () => carregarVitrine(),
 });
 
-const WHATSAPP = `https://wa.me/5548991788090?text=${encodeURIComponent(
+const WHATSAPP = `https://wa.me/5548988392212?text=${encodeURIComponent(
   "Olá! Gostaria de conhecer as motos da VR Multimarcas Biguaçu.",
 )}`;
 
@@ -860,7 +860,7 @@ function Visit() {
                 href={WHATSAPP}
                 className="mt-2 block text-sm font-semibold text-primary hover:underline"
               >
-                (48) 99178-8090
+                (48) 98839-2212
               </a>
             </div>
           </div>
@@ -893,7 +893,7 @@ function Visit() {
               <span aria-hidden>→</span>
             </a>
             <a
-              href="tel:+5548991788090"
+              href="tel:+5548988392212"
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-border px-6 py-4 text-sm font-semibold text-ink transition hover:border-primary hover:text-primary"
             >
               Ligar para a loja
@@ -931,7 +931,7 @@ function Footer() {
           <div className="mt-4 flex flex-col gap-2.5 text-sm">
             <span>Rua Manoel Mariano Ferreira, 160 — Rio Caveiras, Biguaçu/SC</span>
             <a href={WHATSAPP} className="transition hover:text-primary">
-              (48) 99178-8090
+              (48) 98839-2212
             </a>
           </div>
         </div>
