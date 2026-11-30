@@ -67,7 +67,7 @@ export const UNIDADES: Record<UnidadeId, Unidade> = {
       curto: "Rua Manoel Mariano Ferreira, 160, Rio Caveiras, Biguaçu/SC",
       busca: "Rua Manoel Mariano Ferreira, 160, Rio Caveiras, Biguaçu - SC, 88161-372",
     },
-    whatsapp: { e164: "5548991788090", exibicao: "(48) 99178-8090" },
+    whatsapp: { e164: "5548988392212", exibicao: "(48) 98839-2212" },
     horario: ["Segunda a sábado: 10:00 às 19:00", "Domingo: fechado"],
     funcionamento: [
       {
